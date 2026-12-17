@@ -1,0 +1,20 @@
+{
+  "name": "pypugjs",
+  "package": "pypugjs",
+  "version": "1.0.0",
+  "title": "مكتبة pypugjs للغة APL",
+  "description": "مكتبة pypugjs للغة APL. كلمات عربية للغة APL تلف حزمة pypugjs.",
+  "entry": "pypugjs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pypugjs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pypugjs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pypugjs"
+}
